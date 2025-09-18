@@ -1,0 +1,41 @@
+/* assets/css/style.css */
+
+/* Color variables */
+:root {
+  --brand: #0d6efd; /* Bootstrap primary blue */
+}
+
+/* General body styling */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8f9fa; /* light gray background */
+  line-height: 1.6;
+}
+
+/* Navbar brand color */
+.navbar-brand {
+  color: var(--brand);
+}
+
+/* Hero background */
+header.bg-light {
+  background: linear-gradient(180deg, #ffffff, #f8f9fa);
+}
+
+/* Feature cards image */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer styling */
+footer {
+  background: transparent;
+}
+
+/* Small screen tweaks */
+@media (max-width: 576px) {
+  .display-5 {
+    font-size: 1.6rem;
+  }
+}
